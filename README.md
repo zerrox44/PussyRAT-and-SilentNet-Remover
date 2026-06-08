@@ -27,11 +27,6 @@ The `requirements.txt` file is intentionally empty because `remover.py` only use
 
 1. Open PowerShell or Command Prompt.
 2. Navigate to the repository folder:
-
-```powershell
-cd C:\Users\finn-\Desktop\views
-```
-
 3. Run the script with Python:
 
 ```powershell
